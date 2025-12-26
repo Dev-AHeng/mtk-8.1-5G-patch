@@ -1,0 +1,1 @@
+echo "persist.sys.signaltype=5"
